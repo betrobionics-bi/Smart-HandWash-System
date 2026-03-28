@@ -25,3 +25,32 @@ This system uses sensors and actuators to detect the presence of hands and autom
 ## Objectives
 - Reduce human contact
 - Improve public
+
+## Impact of the Project 🌍
+
+The Smart Hand Wash System has a strong potential impact across different sectors by improving hygiene, safety, and automation.
+
+### 🏨 Hotels
+- Enhances customer hygiene and safety
+- Provides a modern and contactless experience
+- Builds trust with clients
+
+### 🍽️ Restaurants
+- Reduces contamination risks in food environments
+- Encourages regular handwashing for staff and customers
+- Improves health compliance standards
+
+### 🏫 Schools
+- Promotes hygiene among students
+- Reduces the spread of infectious diseases
+- Easy to use for children (contactless system)
+
+### 🏢 Offices
+- Improves workplace hygiene
+- Reduces employee sick days
+- Supports a healthier working environment
+
+### 🎓 Universities
+- Supports large-scale hygiene management
+- Encourages innovation and smart campus solutions
+- Can be integrated into IoT-based campus systems
